@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman';
+    background: #3f5251;
+}
+
+.container {
+    width: 1000px;                                                      px;
+    margin: 40px auto;
+    display: flex;
+    background: #f4f2ed;
+    border-radius: 20px;    
+}
+
+/* LEFT */
+.left {
+    width: 50%;
+    padding: 40px;
+    position: relative;
+}
+
+.about-tag {
+    position: absolute;
+    left: -80px;
+    top: 120px;
+    background: #5f7473;
+    color: white;
+    padding: 10px;
+    transform: rotate(-90deg);
+    letter-spacing: 2px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+#name {
+    margin-top: -40px ;
+    height: 175px;
+}
+
+.info-box {
+    background: #5f7473;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.circle-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid #dcdcdc;
+}
+
+.circle-photo img {
+    width: 100%;
+}
+
+.bio {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.colors-title {
+    margin-top: 30px;
+}
+
+.colors span {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.c1 { background: #2f3f3e; }
+.c2 { background: #6c8482; }
+.c3 { background: #8b5e3c; }
+.c4 { background: #eaeaea; }
+
+/* RIGHT */
+.right {
+    width: 50%;
+    padding: 40px;
+    background: #eef0ec;
+    position: relative;
+}
+
+.polaroid {
+    background: white;
+    padding: 10px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.polaroid img {
+    width: 100%;
+}
+
+.card {
+    background: #4f6463;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+
+.section {
+    background: #eef0ec;
+    padding: 15px;
+    border-radius: 12px;
+    width: 85%;
+}
+
+.section h3 {
+    margin-top: 0;
+    color: #3f5251;
+}
+
+/* Better spacing */
+.section p {
+    margin: 5px 0;
+}
+
+.section ul {
+    padding-left: 18px;
+}
+
+/* RIGHT bigger cards */
+.card.big {
+    width: 85%;
+}
